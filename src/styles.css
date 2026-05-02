@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .container {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-gap {
+    @apply py-16 md:py-24;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center rounded-xl px-6 py-3 font-semibold transition duration-200;
+  }
+
+  .btn-light {
+    @apply bg-white text-campaign-deep hover:bg-slate-100;
+  }
+
+  .btn-outline {
+    @apply border border-white/60 text-white hover:bg-white/10;
+  }
+}
+
+.hero-bg {
+  background: linear-gradient(125deg, #0c2d5c 0%, #145da0 48%, #45a3e5 100%);
+  color: #fff;
+}
